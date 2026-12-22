@@ -1,0 +1,19 @@
+menu_item_id,restaurant_id,item_name,category,vegetarian,allergen_tags,base_price_inr,base_price_aed,is_active
+M001,R001,Paneer Tikka Bowl,Main,true,dairy,533.2,28.1,true
+M002,R006,Chicken Biryani,Main,false,none,144.58,33.48,true
+M003,R006,Veg Biryani,Main,true,none,368.75,9.17,true
+M004,R004,Classic Margherita,Main,true,"gluten,dairy",500.93,23.3,true
+M005,R005,Peri Peri Wrap,Main,false,gluten,522.66,30.54,true
+M006,R002,Caesar Salad,Salad,false,"dairy,egg",97.2,35.26,true
+M007,R003,Pad Thai,Main,false,"peanut,egg",126.27,45.55,true
+M008,R008,Chocolate Brownie,Dessert,true,"gluten,dairy",119.33,24.69,true
+M009,R008,Mango Cheesecake,Dessert,true,"dairy,gluten",144.32,27.04,true
+M010,R007,Grilled Salmon,Main,false,fish,169.37,29.73,true
+M011,R005,Falafel Wrap,Main,true,"gluten,sesame",388.55,14.16,true
+M012,R009,Masala Fries,Side,true,none,215.05,9.41,true
+M013,R001,Dal Makhani,Main,true,dairy,352.82,33.58,true
+M014,R009,Chicken Shawarma,Main,false,gluten,514.46,53.6,true
+M015,R002,Hummus Plate,Side,true,sesame,217.27,20.14,true
+M016,R001,Garlic Naan,Side,true,"gluten,dairy",183.39,12.02,true
+M017,R003,Miso Ramen,Main,false,"soy,gluten",405.63,41.69,true
+M018,R008,Iced Latte,Beverage,true,dairy,354.49,22.95,true

@@ -1,0 +1,10 @@
+restaurant_id,restaurant_name,cuisine,price_band,brand_group
+R001,Urban Tandoor,Indian,MID,URBANTANDOOR
+R002,Green Bowl Co,Healthy,MID,GREENBOWLCO
+R003,Wok This Way,Asian,MID,WOKTHISWAY
+R004,Pizza District,Italian,MID,PIZZADISTRICT
+R005,Wrap & Roll,Fast Casual,LOW,WRAP&ROLL
+R006,The Biryani Room,Indian,MID,THEBIRYANIROOM
+R007,Coastal Catch,Seafood,HIGH,COASTALCATCH
+R008,Sweet Theory,Desserts,LOW,SWEETTHEORY
+R009,Grill House 24,Grill,HIGH,GRILLHOUSE24

@@ -1,0 +1,19 @@
+outlet_id,restaurant_id,city,region,country_code,timezone,service_zone,is_active
+O001,R001,Hyderabad,Telangana,IN,Asia/Kolkata,HYDERABAD_ZONE_2,true
+O002,R001,Dubai,Dubai,AE,Asia/Dubai,DUBAI_ZONE_3,true
+O003,R002,Hyderabad,Telangana,IN,Asia/Kolkata,HYDERABAD_ZONE_1,true
+O004,R002,Sharjah,Sharjah,AE,Asia/Dubai,SHARJAH_ZONE_1,true
+O005,R003,Mumbai,Maharashtra,IN,Asia/Kolkata,MUMBAI_ZONE_1,true
+O006,R003,Dubai,Dubai,AE,Asia/Dubai,DUBAI_ZONE_1,true
+O007,R004,Hyderabad,Telangana,IN,Asia/Kolkata,HYDERABAD_ZONE_3,true
+O008,R004,Dubai,Dubai,AE,Asia/Dubai,DUBAI_ZONE_2,true
+O009,R005,Bengaluru,Karnataka,IN,Asia/Kolkata,BENGALURU_ZONE_1,true
+O010,R005,Sharjah,Sharjah,AE,Asia/Dubai,SHARJAH_ZONE_3,true
+O011,R006,Mumbai,Maharashtra,IN,Asia/Kolkata,MUMBAI_ZONE_2,true
+O012,R006,Abu Dhabi,Abu Dhabi,AE,Asia/Dubai,ABU_DHABI_ZONE_2,true
+O013,R007,Mumbai,Maharashtra,IN,Asia/Kolkata,MUMBAI_ZONE_1,true
+O014,R007,Abu Dhabi,Abu Dhabi,AE,Asia/Dubai,ABU_DHABI_ZONE_2,true
+O015,R008,Bengaluru,Karnataka,IN,Asia/Kolkata,BENGALURU_ZONE_1,true
+O016,R008,Abu Dhabi,Abu Dhabi,AE,Asia/Dubai,ABU_DHABI_ZONE_2,true
+O017,R009,Hyderabad,Telangana,IN,Asia/Kolkata,HYDERABAD_ZONE_3,true
+O018,R009,Sharjah,Sharjah,AE,Asia/Dubai,SHARJAH_ZONE_1,true
